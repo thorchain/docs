@@ -4,7 +4,7 @@ This file is for **coding agents editing this checkout**. It is not visitor docu
 
 ## Repository overview
 
-This is the documentation repository for THORChain, structured as a GitBook project. The documentation covers a cross-chain liquidity protocol built on the Cosmos SDK that enables native asset swaps across blockchains without wrapped tokens.
+This is the documentation repository for THORChain, structured as a GitBook project. The documentation covers a cross-chain decentralized exchange (DEX) built on the Cosmos SDK that enables native asset swaps across blockchains without wrapped tokens.
 
 Live: [docs.thorchain.org](https://docs.thorchain.org). Source: GitHub `thorchain/docs` on `master`. Git Sync maps the repo root to one GitBook space (`gitbook-docs.yaml`, `key: thorchain-docs`). Do not rotate that key.
 
@@ -28,7 +28,7 @@ GitBook publishes `##` headings in `SUMMARY.md` as URL prefixes: Technical Docum
 
 ### Core protocol concepts
 
-- **Cross-chain Liquidity Pools (CLPs)** - AMM mechanism with slip-based fees for native asset swaps
+- **Continuous Liquidity Pools (CLPs)** - AMM mechanism with slip-based fees for native asset swaps
 - **Threshold Signature Schemes (TSS)** - Distributed key management for cross-chain custody
 - **Bifrost Protocol** - Chain-agnostic bridge supporting UTXO, EVM, BFT, and Cryptonote chains
 - **RUNE** - Native settlement token with 4 roles: Liquidity, Security, Governance, Incentives
