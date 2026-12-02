@@ -1,8 +1,12 @@
+---
+description: How THORChain secures funds and changes its rules, through bonded nodes, TSS vaults, node churn, Mimir and the Incentive Pendulum.
+---
+
 # Network Security and Governance
 
 ## Introduction
 
-THORChain is a cross-chain protocol that enables the exchange of assets across different blockchains, with RUNE as its native token.
+THORChain is a cross-chain decentralized exchange (DEX), with RUNE as its native token.
 
 The network relies on several mechanisms to ensure security, decentralization, and economic balance: validator bonding, TSS (Threshold Signature Scheme), threshold-signed vaults, inbound and outbound vaults, node churn, the Mimir governance system, and the Incentive Pendulum.
 

@@ -1,6 +1,8 @@
 ---
-description: A high-level overview of what THORChain is, does, encourages, and pursues.
+description: THORChain is a cross-chain decentralized exchange (DEX) for swapping native assets between blockchains, without wrapped tokens or bridges.
 ---
+
+THORChain is a cross-chain decentralized exchange (DEX). It swaps native assets between blockchains, such as Bitcoin for Ethereum, in a single transaction from your own wallet.
 
 These docs are a high level overview of what THORChain is, how it works, a breakdown of the RUNE & TCY tokens, and how to run a THORChain node (THORNode).
 

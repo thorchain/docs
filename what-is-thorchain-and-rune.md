@@ -1,6 +1,10 @@
+---
+description: What THORChain is (a cross-chain decentralized exchange), what RUNE and TCY are, and which blockchains it supports.
+---
+
 # What is THORChain, RUNE, and TCY?
 
-THORChain is a Layer-1 blockchain that enables different cryptocurrencies to work together. It acts as a decentralized exchange (DEX) that allows you to swap coins across different blockchains in a single step.
+THORChain is a cross-chain decentralized exchange (DEX) that lets you swap coins across different blockchains in a single step. It runs as its own Layer-1 blockchain.
 
 Every swap on THORChain happens directly from your wallet in a safe and permissionless way.
 THORChain doesn't hold your funds—though it does retain your inbound asset briefly during the swap before immediately sending you the output asset. You never give up custody to a centralized entity.

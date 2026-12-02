@@ -10,13 +10,13 @@ All the following are community-run resources. There are no "official" channels.
 
 **Website:** [**thorchain.org**](http://thorchain.org/)
 
-**Socials**: [**Telegram**](https://t.me/thorchain_org) **|** [**Dev Discord**](https://discord.gg/u6wMSKHpD4) **|** [**Twitter**](https://twitter.com/THORchain) **|** [**Blog**](https://blog.thorchain.org/)
+**Socials**: [**Telegram**](https://t.me/thorchain_org) **|** [**Dev Discord**](https://discord.gg/u6wMSKHpD4) **|** [**Twitter**](https://x.com/THORchain) **|** [**Blog**](https://blog.thorchain.org/)
 
 **Documentation:** [**Docs**](https://docs.thorchain.org/) **|** [**Dev Docs**](https://dev.thorchain.org/) **|** [**White Paper**](https://github.com/thorchain/Resources/blob/master/Whitepapers/THORChain-Whitepaper-May2020.pdf) **|** [**Audits**](https://github.com/thorchain/Resources/tree/master/Audits)
 
 **Development**: [**GitLab**](https://gitlab.com/thorchain) **|** [**GitHub**](https://github.com/thorchain) **|** [**Bounty Program**](https://gitlab.com/thorchain/thornode/-/blob/develop/bugbounty.md) **|** [**Dev Discord**](https://discord.gg/u6wMSKHpD4)
 
-**Security:** [**Layers of Security**](https://medium.com/thorchain/thorchains-layers-of-security-e308d537acf1) **|** [**Hardening the Protocol**](https://medium.com/thorchain/hardening-the-thorchain-protocol-f80164de7685)**|** [**Halt Controls**](https://dev.thorchain.org/concepts/network-halts.html)
+**Security:** [**Network Security and Governance**](network-security-governance.md) **|** [**Security Deep Dive**](technical-deep-dive/security.md) **|** [**Halt Controls**](https://dev.thorchain.org/concepts/network-halts.html)
 
 **Block Explorers**: [**RuneScan**](https://runescan.io) **|** [**THORChain.net**](https://thorchain.net/#/txs) **|** [**THORChain Tx Tracker**](https://track.thorchain.org/) **|** [**xScanner**](https://www.xscanner.org/)
 
@@ -27,6 +27,8 @@ All the following are community-run resources. There are no "official" channels.
 ## **Community Projects**
 
 Below is a list of active THORChain community projects. If you would like to be funded to build something in the THORChain ecosystem, please build something first, then reach out.
+
+The full community directory is at [**thorchain.org/ecosystem**](https://thorchain.org/ecosystem).
 
 ## Exchanges with THORChain-only Routes
 
@@ -44,17 +46,13 @@ Below is a list of active THORChain community projects. If you would like to be 
 
 [**Coinbot**](https://t.me/TeamCoinBot_bot) - Telegram Exchange Bot for THORChain
 
-[**Decentralfi**](https://decentralfi.io/) - Exchange Powered by THORChain
-
-[**DefiSpot**](https://www.defispot.com/trade) - Buy and Earn BTC, ETH, and More Fully Decentralized
-
 [**depouch**](https://depouch.com/) - Premier Cross-Chain DEX
 
 [**EIDEX**](https://eidex.io/screener) - Non-Custodial Route Screener Comparing 33+ Swap Sources
 
 [**FortunaSwap**](https://fortunaswap.finance/) - Cross-Chain DEX
 
-[**Jumper Exchange**](https://jumper.exchange/) - Multi-chain Liquidity Aggregator Powered by Li.Fi
+[**Jumper Exchange**](https://jumper.xyz/) - Multi-chain Liquidity Aggregator Powered by Li.Fi
 
 [**Junction Exchange**](https://app.junction.exchange/) - Refer. Trade. Earn Together
 
@@ -68,21 +66,15 @@ Below is a list of active THORChain community projects. If you would like to be 
 
 [**Symbiosis Finance**](https://symbiosis.finance/) - A Multi-chain Liquidity Protocol
 
+[**THORDEX**](https://thordex.io/) - Non-custodial Interface for THORChain
+
 [**THORSwap**](https://thorswap.finance/) - World's First Multi-chain Dex Powered by THORChain
 
-[**Unizen**](https://zcx.com/trade) - Omni-chain Enabled Aggregator
-
 ### Integrated Wallets and Exchanges
-
-[**Cake Wallet**](https://cakewallet.com/) - Payments Made Easy
 
 [**Edge Wallet**](https://edge.app/) - Cross-platform Mobile Application
 
 [**Gem Wallet**](https://gemwallet.com/) - Open-source Crypto Wallet and Defi Wallet
-
-[**Giddy**](https://giddy.co/) - Your Keys. Your Crypto.
-
-[**Liquality**](https://liquality.io/) - Browser Extension Crypto Wallet with Built-In Swaps
 
 [**ShapeShift**](https://shapeshift.com/) - The Original Multichain Exchange
 
@@ -100,9 +92,7 @@ Below is a list of active THORChain community projects. If you would like to be 
 
 [**Keplr**](https://www.keplr.app/) - Your Multichain Gateway
 
-[**Ledger**](https://www.ledger.com/) - Hardware Wallet with [RUNE Support](https://support.ledger.com/hc/en-us/articles/4402987997841-THORChain-RUNE-?docs=true): The Smartest Way to Secure your Crypto
-
-[**MetaMask via ShapeShift Snap**](https://shapeshift.com/snap) - Browser Extension Wallet: Multichain Snap for MetaMask
+[**Ledger**](https://www.ledger.com/) - Hardware Wallet with [RUNE Support](https://www.ledger.com/coin/wallet/thorchain): The Smartest Way to Secure your Crypto
 
 ### **Education**
 
@@ -116,15 +106,13 @@ Below is a list of active THORChain community projects. If you would like to be 
 
 [**THORYield**](https://thoryield.com/) - View your added liquidity on THORChain
 
-[**DecentralFi**](https://decentralfi.io/) - Track positions  - https://decentralfi.io/liquidity?wallet={thor address}
-
 [**THORChain Information Bot**](https://t.me/thor_infobot) - Useful commands to fetch network info
 
-[**THORChain THOR InfoBot**](https://twitter.com/THOR_InfoBot) - Monitoring of major events in THORChain
-
-[**THORChain Vision**](https://thorchain.vision/console) - Contains key stats and figures related to core THORChain operations
+[**THORChain THOR InfoBot**](https://x.com/THOR_InfoBot) - Monitoring of major events in THORChain
 
 [**Raynalytics**](https://raynalytics.net/) - Real-time, on-chain analytics and dashboards for THORChain
+
+[**Boone Tools**](https://boone.tools/)
 
 ## **Infrastructure**
 
@@ -156,13 +144,11 @@ See the [THORChain Developer Documentation](https://dev.thorchain.org/)
 
 ## Community Dev Projects
 
-[**XChainJS**](https://xchainjs.org)- A library with a common interface for multiple blockchains, built for simple and fast integration for wallets and more, in JS. [Docs link](http://docs.xchainjs.org/).
+[**XChainJS**](https://xchainjs.org) - A library with a common interface for multiple blockchains, built for simple and fast integration for wallets and more, in JS. [Docs link](http://docs.xchainjs.org/).
 
-[**SwapKit**](https://docs.thorswap.finance/swapkit-docs/) - By THORSwap offers a composable, user-friendly Partner API/SDK on top of THORChain's cross-chain decentralized exchange.
+[**SwapKit**](https://docs.swapkit.dev/) - Offers a composable, user-friendly Partner API/SDK on top of THORChain's cross-chain decentralized exchange.
 
-[**Ledger -**](https://www.npmjs.com/package/@thorchain/ledger-thorchain)Client library to communicate with a THORChain App running in a Ledger.
-
-[**xchainpy-lib**](https://github.com/xchainjs/xchainpy-lib) - A library with a common interface for multiple blockchains, built for simple and fast integration for wallets and more, in PY.
+[**Ledger**](https://www.npmjs.com/package/@thorchain/ledger-thorchain) - Client library to communicate with a THORChain App running in a Ledger.
 
 [**thorchain-arb**](https://github.com/hoodieonwho/thorchain-arb) - THORChain Arb Bot.
 
@@ -178,28 +164,30 @@ See the [THORChain Developer Documentation](https://dev.thorchain.org/)
 
 [**THORSwap**](https://discord.gg/thorswap) - Discord Server
 
-[**THORWallet DEX**](https://discord.gg/gzs8skbaR3) - Discord Server
+[**THORWallet DEX**](https://t.me/THORWalletOfficial) - Telegram Group
 
 [**Vultisig**](https://discord.gg/rzKjMMwjwU) - Discord Server
 
 ### Regional Socials
 
-Russian: [https://t.me/ThorchainRussian](https://t.me/ThorchainRussian)
-
 Chinese: [https://t.me/thorchain_chinese](https://t.me/thorchain_chinese)
-
-Italian: [https://t.me/THORChain_Italy](https://t.me/THORChain_Italy)
-
-Portuguese: [https://t.me/thorchainportuguese](https://t.me/thorchainportuguese)
-
-French: [https://t.me/THORChainFr](https://t.me/THORChainFr)
-
-Spanish: [http://t.me/THORChain_es](http://t.me/THORChain_es)
 
 Dutch: [https://t.me/nl_be_thorchain_rune](https://t.me/nl_be_thorchain_rune)
 
-German: [https://t.me/ThorChainGermany](https://t.me/ThorChainGermany)
+France: [https://t.me/THORChainFr](https://t.me/THORChainFr)
 
-Vietnamese: [https://t.me/Thorchain_Rune_Vietnam](https://t.me/Thorchain_Rune_Vietnam)
+German: [https://t.me/THORChain_German](https://t.me/THORChain_German)
 
 Indian: [https://t.me/thorchainIndia](https://t.me/thorchainIndia)
+
+Italian: [https://t.me/THORChain_Italy](https://t.me/THORChain_Italy)
+
+Polish: [https://t.me/Thorchain_PL](https://t.me/Thorchain_PL)
+
+Portuguese: [https://t.me/thorchainportuguese](https://t.me/thorchainportuguese)
+
+Russian: [https://t.me/ThorchainRus](https://t.me/ThorchainRus)
+
+Spanish: [http://t.me/THORChain_es](http://t.me/THORChain_es)
+
+Vietnamese: [https://t.me/Thorchain_Rune_Vietnam](https://t.me/Thorchain_Rune_Vietnam)
