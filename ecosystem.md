@@ -144,11 +144,11 @@ See the [THORChain Developer Documentation](https://dev.thorchain.org/)
 
 ## Community Dev Projects
 
-[**XChainJS**](https://xchainjs.org)- A library with a common interface for multiple blockchains, built for simple and fast integration for wallets and more, in JS. [Docs link](http://docs.xchainjs.org/).
+[**XChainJS**](https://xchainjs.org) - A library with a common interface for multiple blockchains, built for simple and fast integration for wallets and more, in JS. [Docs link](http://docs.xchainjs.org/).
 
-[**SwapKit**](https://docs.swapkit.dev/) - By THORSwap offers a composable, user-friendly Partner API/SDK on top of THORChain's cross-chain decentralized exchange.
+[**SwapKit**](https://docs.swapkit.dev/) - Offers a composable, user-friendly Partner API/SDK on top of THORChain's cross-chain decentralized exchange.
 
-[**Ledger -**](https://www.npmjs.com/package/@thorchain/ledger-thorchain)Client library to communicate with a THORChain App running in a Ledger.
+[**Ledger**](https://www.npmjs.com/package/@thorchain/ledger-thorchain) - Client library to communicate with a THORChain App running in a Ledger.
 
 [**thorchain-arb**](https://github.com/hoodieonwho/thorchain-arb) - THORChain Arb Bot.
 
