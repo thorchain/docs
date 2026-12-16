@@ -58,6 +58,8 @@ The full community directory is at [**thorchain.org/ecosystem**](https://thorcha
 
 [**LeoDex**](https://leodex.io/) - CrossChain DEX Interface
 
+[**MeritSwap**](https://meritswap.com/) - Compares THORChain and Other Native Swap Routes, 0% Added Fee
+
 [**Native Swap**](https://nativeswap.io/) - Native Cross-Chain Trading Without Barriers
 
 [**Rango Exchange**](https://rango.exchange/) - First Multi-chain DEX Aggregator
