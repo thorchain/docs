@@ -44,6 +44,8 @@ The full community directory is at [**thorchain.org/ecosystem**](https://thorcha
 
 [**ASGARDEX Desktop**](https://www.asgardex.com/) - Wallet and Exchange Client for THORChain
 
+[**Bitpont**](https://www.bitpont.com/bridge/bitcoin/) - Native ETH to BTC swaps with delivery and refund tracking
+
 [**Coinbot**](https://t.me/TeamCoinBot_bot) - Telegram Exchange Bot for THORChain
 
 [**depouch**](https://depouch.com/) - Premier Cross-Chain DEX
