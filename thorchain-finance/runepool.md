@@ -30,11 +30,10 @@ Adding RUNE to RUNEPool abstracts away user experience complexities, focusing on
 
 There are multiple dashboards to track the performance of RUNE added to the RUNEPool:
 
-- [thorchain.network/runepool](https://thorchain.network/runepool)
 - [thorchain.net/thorfi/runepool](https://thorchain.net/thorfi/runepool)
 - [runescan.io/txs?type=runepool](https://runescan.io/txs?type=runepool)
 
-Dashboards continuously evolve as THORChain expands, but taking the example of [THORChain.network](https://thorchain.network/runepool) you will find the following in the dashboard:
+Dashboards continuously evolve as THORChain expands, but you will typically find the following:
 
 - Provider: The wallet that provided the RUNE
 - Deposit: How much RUNE was provided by the provider

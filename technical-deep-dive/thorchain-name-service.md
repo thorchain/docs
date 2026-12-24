@@ -14,46 +14,30 @@ Users use a special memo and a THORChain `MsgDeposit` transaction to register th
 
 A THORChain address can be assigned one (1) THORName to manage the other addresses associated. For example: the THORName chris can receive $BTC to the chris.btc address, chris.eth to receive $ETH and so forth. Wallet providers will easily be able to integrate to resolve cross-chain addresses for a user.
 
-Example from [https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/td](https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/td)
+Example from [https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/dx](https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/dx)
 
 ```json
 {
   "entries": [
     {
-      "address": "0xee7ba2d9eca389928a628bf26ea87e65a5c27eca",
+      "address": "0xe282cb156555bba777f58dfd40671363e4ae0519",
       "chain": "AVAX"
     },
     {
-      "address": "qznskghhug46gxkx8ykxqxj4kmczge6zjg9trsgf5d",
-      "chain": "BCH"
-    },
-    {
-      "address": "0xee7ba2d9eca389928a628bf26ea87e65a5c27eca",
-      "chain": "BSC"
-    },
-    {
-      "address": "bc1qqtuq6td6enadcz8v7t2eafph0pq0cfjw2mzug9",
+      "address": "bc1qzatme9aaa6vv699ea0zh9pl4lywn3xhdag6q5m",
       "chain": "BTC"
     },
     {
-      "address": "DBVz9bMNtDYrVLGqwhiFUzpYGcQu1B3PuR",
-      "chain": "DOGE"
-    },
-    {
-      "address": "0xe020c8934b23e5bcca1e7eecdb6f39674029fe47",
+      "address": "0xfe5933a0a21b99e10b8e6e03149bdc8d6250c3f4",
       "chain": "ETH"
     },
     {
-      "address": "cosmos10w52zp06zccjq8zv9sh77p3n2c8sc559q5yl0z",
-      "chain": "GAIA"
-    },
-    {
-      "address": "thor1ymkrqd4klk2sjdqk7exufa4rlm89rp0h8n7hr2",
+      "address": "thor1rr6rahhd4sy76a7rdxkjaen2q4k4pw2g06w7qp",
       "chain": "THOR"
     }
   ],
-  "expire": "23726750",
-  "owner": "thor1ymkrqd4klk2sjdqk7exufa4rlm89rp0h8n7hr2"
+  "expire": "32209433",
+  "owner": "thor1rr6rahhd4sy76a7rdxkjaen2q4k4pw2g06w7qp"
 }
 ```
 
@@ -64,19 +48,19 @@ A THORName can hold an address for any native L1 chain on THORChain; see [Suppor
 A THORName can be queried by going to `/thorname/{thorname}`
 
 {% hint style="info" %}
-[https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/orion](https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/orion)
+[https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/dx](https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/dx)
 {% endhint %}
 
 A THORName can be checked using `/thorname/lookup/{thorname}`
 
 {% hint style="info" %}
-[https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/orion](https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/orion)
+[https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/dx](https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/lookup/dx)
 {% endhint %}
 
 While there is no reverse on-chain reverse lookup, a reverse lookup is possible within THORChain via using a given THORName `/thorname/lookup/{address}.`
 
 {% hint style="info" %}
-Example using a THOR address: [https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/rlookup/thor15r77zzt7n6kyydw7ajkefdrrv6n0dpplvm83pd](https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/rlookup/thor15r77zzt7n6kyydw7ajkefdrrv6n0dpplvm83pd)
+Example using a THOR address: [https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/rlookup/thor1rr6rahhd4sy76a7rdxkjaen2q4k4pw2g06w7qp](https://gateway.liquify.com/chain/thorchain_midgard/v2/thorname/rlookup/thor1rr6rahhd4sy76a7rdxkjaen2q4k4pw2g06w7qp)
 {% endhint %}
 
 ## Fees
