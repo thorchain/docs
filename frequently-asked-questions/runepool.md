@@ -26,7 +26,6 @@ RUNEPool gathers idle RUNE from centralized exchanges and custodial services, mo
 
 Multiple dashboards are available to track RUNEPool performance:
 
-- [thorchain.network/runepool](http://thorchain.network/runepool)
 - [thorchain.net/thorfi/runepool](http://thorchain.net/thorfi/runepool)
 - [runescan.io/txs?type=runepool](http://runescan.io/txs?type=runepool)
 
